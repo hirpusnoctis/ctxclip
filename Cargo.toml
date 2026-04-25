@@ -1,0 +1,17 @@
+[package]
+name = "ctxclip"
+version = "0.1.0"
+edition = "2021"
+description = "Copy curated project files into your clipboard as clean, AI-ready context."
+license = "MIT"
+repository = "https://github.com/hirpusnoctis/ctxclip"
+keywords = ["cli", "ai", "clipboard", "context", "developer-tools"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+# clap gives polished help/errors without turning this small CLI into a
+# framework-heavy app.
+clap = { version = "4.6.1", features = ["derive"] }
+# Git ignore semantics are subtle enough that a focused, battle-tested crate is
+# safer and more maintainable.
+ignore = "0.4.25"
